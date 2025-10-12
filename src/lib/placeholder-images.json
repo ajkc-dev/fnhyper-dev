@@ -41,6 +41,12 @@
       "description": "Process automation using AI",
       "imageUrl": "https://picsum.photos/seed/blog3/800/600",
       "imageHint": "automation workflow"
+    },
+    {
+      "id": "video-banner-bg",
+      "description": "A futuristic cityscape with glowing lights.",
+      "imageUrl": "https://picsum.photos/seed/bannercity/1920/1080",
+      "imageHint": "cyberpunk city"
     }
   ]
 }
