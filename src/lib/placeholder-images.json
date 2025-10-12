@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "enterprise-logo-1",
+      "description": "Logo for QuantumLeap Inc.",
+      "imageUrl": "https://picsum.photos/seed/logo1/140/40",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "enterprise-logo-2",
+      "description": "Logo for Apex Solutions",
+      "imageUrl": "https://picsum.photos/seed/logo2/140/40",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "enterprise-logo-3",
+      "description": "Logo for Stellar Corp",
+      "imageUrl": "https://picsum.photos/seed/logo3/140/40",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "enterprise-logo-4",
+      "description": "Logo for Meridian Financial",
+      "imageUrl": "https://picsum.photos/seed/logo4/140/40",
+      "imageHint": "company logo"
+    }
+  ]
 }
