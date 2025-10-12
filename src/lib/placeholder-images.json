@@ -44,9 +44,9 @@
     },
     {
       "id": "video-banner-bg",
-      "description": "A futuristic cityscape with glowing lights.",
-      "imageUrl": "https://picsum.photos/seed/bannercity/1920/1080",
-      "imageHint": "cyberpunk city"
+      "description": "An abstract background of glowing binary code.",
+      "imageUrl": "https://picsum.photos/seed/binarycode/1920/1080",
+      "imageHint": "binary code"
     }
   ]
 }
