@@ -11,11 +11,14 @@ export default function Header() {
           <span className="font-headline tracking-tight">FnHyper</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
-          <Link href="#products" className="text-muted-foreground transition-colors hover:text-foreground">
+          <Link href="/#products" className="text-muted-foreground transition-colors hover:text-foreground">
             Products
           </Link>
-          <Link href="#testimonials" className="text-muted-foreground transition-colors hover:text-foreground">
+          <Link href="/#testimonials" className="text-muted-foreground transition-colors hover:text-foreground">
             Customers
+          </Link>
+          <Link href="/blog" className="text-muted-foreground transition-colors hover:text-foreground">
+            Blog
           </Link>
         </nav>
         <div className="ml-auto">
